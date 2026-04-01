@@ -1,0 +1,13 @@
+{
+  "name": "movie-bridge",
+  "version": "1.0.0",
+  "description": "Send movie files between Android and iPhone using a browser",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "ws": "^8.17.1"
+  }
+}

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Bridge</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="glass-card">
+        <h1>Movie Bridge</h1>
+        <p class="subtitle">Send movies between Android and iPhone directly in the browser.</p>
+
+        <div class="row">
+          <label for="roomCode">Room code</label>
+          <div class="inline">
+            <input id="roomCode" maxlength="10" placeholder="e.g. MOVIE123" />
+            <button id="joinBtn">Join</button>
+          </div>
+          <small>Open this same site on both phones and use the same room code.</small>
+        </div>
+
+        <div class="row status-box" id="statusBox">Not connected</div>
+
+        <div class="row">
+          <label for="movieInput">Choose movie file</label>
+          <input id="movieInput" type="file" accept="video/*" />
+          <button id="sendBtn" disabled>Send Movie</button>
+        </div>
+
+        <div class="row progress-row">
+          <div class="metric">
+            <span>Send</span>
+            <progress id="sendProgress" value="0" max="100"></progress>
+            <small id="sendText">0%</small>
+          </div>
+          <div class="metric">
+            <span>Receive</span>
+            <progress id="receiveProgress" value="0" max="100"></progress>
+            <small id="receiveText">0%</small>
+          </div>
+        </div>
+
+        <div class="row">
+          <h2>Received file</h2>
+          <a id="downloadLink" class="download-link hidden" download>Download movie</a>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
